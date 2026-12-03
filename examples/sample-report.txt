@@ -1,0 +1,31 @@
+TraqIP -- Defensive IP Geolocation Lookup Report
+====================================================
+Generated at: 2026-12-03T11:40:41+00:00
+Mode: single
+Tool: TraqIP 1.0.0 (https://github.com/cyber-site783/traqip)
+
+Lookup log (one line per lookup):
+  2026-12-03T11:40:41+00:00 | 8.8.8.8 | United States, Ashburn | Google LLC
+
+IP: 8.8.8.8
+-----------
+Checked at: 2026-12-03T11:40:41+00:00
+Source: live
+IP version: IPv4 (Global unicast)
+Status: OK
+Country: United States (US)
+Region: Virginia
+City: Ashburn
+ZIP: 20149
+Latitude: 39.03
+Longitude: -77.5
+Timezone: America/New_York
+ISP: Google LLC
+Organisation: Google Public DNS
+ASN: AS15169 Google LLC
+Reverse DNS: Not resolved
+Map: https://www.google.com/maps?q=39.03,-77.5
+
+Summary: 1 IP(s) checked, 1 succeeded, 0 failed.
+
+Note: this report shows only public IP information. It does not show an exact address, a GPS position, or the identity of a person.
